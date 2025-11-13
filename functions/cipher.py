@@ -29,8 +29,7 @@ def cheaser_crypt(str: str,offset,mode):
     new_str = ''
     str = str.lower()
     for i in str:
-        print(i)
         new_str += the_mode[mode](i,offset)
-    return new_str
+    return {"encrypted_text": new_str}
     
 
